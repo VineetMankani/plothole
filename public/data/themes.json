@@ -1,0 +1,66 @@
+[
+  {
+    "id": "survival_game",
+    "name": "Survival Game",
+    "description": "A disparate group of individuals find themselves trapped in an unforgiving landscape where survival is the only goal.",
+    "genre": ["Mystery", "Horror"],
+    "tags": ["Outdoor", "Tension", "Team-based"],
+    "image": "survival_game"
+  },
+  {
+    "id": "heist",
+    "name": "The Great Heist",
+    "description": "A team of experts must pull off the impossible - stealing from the most secure location on Earth.",
+    "genre": ["Thriller", "Adventure"],
+    "tags": ["Planning", "Action", "High-stakes"],
+    "image": "heist"
+  },
+  {
+    "id": "haunted_mansion",
+    "name": "Haunted Mansion",
+    "description": "Friends gather in an old mansion rumored to be haunted, only to discover the legends are very real.",
+    "genre": ["Horror", "Mystery"],
+    "tags": ["Supernatural", "Scary", "Investigation"],
+    "image": "haunted_mansion"
+  },
+  {
+    "id": "space_colony",
+    "name": "Space Colony",
+    "description": "A diverse crew aboard a distant space station must work together to survive alien encounters and system failures.",
+    "genre": ["Sci-Fi", "Adventure"],
+    "tags": ["Space", "Technology", "Aliens"],
+    "image": "space_colony"
+  },
+  {
+    "id": "time_travelers",
+    "name": "Time Travelers",
+    "description": "A group accidentally travels through time and must navigate historical events to return home.",
+    "genre": ["Sci-Fi", "Adventure"],
+    "tags": ["Time", "History", "Paradoxes"],
+    "image": "time_travelers"
+  },
+  {
+    "id": "zombie_apocalypse",
+    "name": "Zombie Apocalypse",
+    "description": "When the dead rise, a band of survivors must find shelter and uncover the origin of the outbreak.",
+    "genre": ["Horror", "Action"],
+    "tags": ["Post-apocalyptic", "Gore", "Survival"],
+    "image": "zombie_apocalypse"
+  },
+  {
+    "id": "detective_mystery",
+    "name": "Detective Mystery",
+    "description": "A group of amateur detectives stumble upon a murder and must solve it before the real killer strikes again.",
+    "genre": ["Mystery", "Thriller"],
+    "tags": ["Crime", "Investigation", "Suspense"],
+    "image": "detective_mystery"
+  },
+  {
+    "id": "paranormal_investigators",
+    "name": "Paranormal Investigators",
+    "description": "A team of paranormal experts investigates supernatural occurrences and uncovers disturbing truths.",
+    "genre": ["Horror", "Mystery"],
+    "tags": ["Supernatural", "Investigation", "Scary"],
+    "image": "paranormal_investigators"
+  }
+]

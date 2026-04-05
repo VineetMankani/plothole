@@ -1,0 +1,86 @@
+[
+  {
+    "id": "brave_leader",
+    "name": "Brave Leader",
+    "archetype": "Hero",
+    "personality": ["Courageous", "Determined", "Commanding"],
+    "skills": ["Leadership", "Strategy", "Physical Strength"]
+  },
+  {
+    "id": "tech_genius",
+    "name": "Tech Genius",
+    "archetype": "Specialist",
+    "personality": ["Smart", "Introverted", "Logical"],
+    "skills": ["Hacking", "Engineering", "Problem-solving"]
+  },
+  {
+    "id": "mysterious_stranger",
+    "name": "Mysterious Stranger",
+    "archetype": "Wildcard",
+    "personality": ["Secretive", "Unpredictable", "Charismatic"],
+    "skills": ["Combat", "Stealth", "Deception"]
+  },
+  {
+    "id": "compassionate_healer",
+    "name": "Compassionate Healer",
+    "archetype": "Support",
+    "personality": ["Empathetic", "Caring", "Observant"],
+    "skills": ["Medical", "Intuition", "Negotiation"]
+  },
+  {
+    "id": "cunning_strategist",
+    "name": "Cunning Strategist",
+    "archetype": "Thinker",
+    "personality": ["Intelligent", "Manipulative", "Ambitious"],
+    "skills": ["Planning", "Psychology", "Persuasion"]
+  },
+  {
+    "id": "wild_adventurer",
+    "name": "Wild Adventurer",
+    "archetype": "Risk-taker",
+    "personality": ["Reckless", "Optimistic", "Free-spirited"],
+    "skills": ["Survival", "Climbing", "Animal instinct"]
+  },
+  {
+    "id": "paranoid_survivor",
+    "name": "Paranoid Survivor",
+    "archetype": "Mentor",
+    "personality": ["Cautious", "Experienced", "Skeptical"],
+    "skills": ["Survival", "Combat", "Trap-making"]
+  },
+  {
+    "id": "innocent_civilian",
+    "name": "Innocent Civilian",
+    "archetype": "Everyman",
+    "personality": ["Naive", "Well-meaning", "Vulnerable"],
+    "skills": ["Common sense", "Luck", "Empathy"]
+  },
+  {
+    "id": "corporate_executive",
+    "name": "Corporate Executive",
+    "archetype": "Antagonist",
+    "personality": ["Ambitious", "Cold", "Calculating"],
+    "skills": ["Business", "Manipulation", "Resources"]
+  },
+  {
+    "id": "occult_expert",
+    "name": "Occult Expert",
+    "archetype": "Specialist",
+    "personality": ["Mysterious", "Knowledge-driven", "Obsessive"],
+    "skills": ["Ancient languages", "Rituals", "Archaeology"]
+  },
+  {
+    "id": "skeptical_journalist",
+    "name": "Skeptical Journalist",
+    "archetype": "Truth-seeker",
+    "personality": ["Curious", "Thorough", "Persistent"],
+    "skills": ["Research", "Communication", "Investigation"]
+  },
+  {
+    "id": "martial_artist",
+    "name": "Martial Artist",
+    "archetype": "Fighter",
+    "personality": ["Disciplined", "Honorable", "Calm"],
+    "skills": ["Combat", "Discipline", "Meditation"]
+  }
+]

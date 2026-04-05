@@ -1,0 +1,72 @@
+[
+  {
+    "id": "best_friends",
+    "name": "Best Friends",
+    "description": "Inseparable companions with deep trust",
+    "dynamics": ["Loyalty", "Support", "Inside jokes"],
+    "color": "#00D4FF"
+  },
+  {
+    "id": "enemies",
+    "name": "Enemies",
+    "description": "Bitter rivals forced to work together",
+    "dynamics": ["Tension", "Competition", "Conflict"],
+    "color": "#FF6B6B"
+  },
+  {
+    "id": "forbidden_love",
+    "name": "Forbidden Love",
+    "description": "Romantic feelings complicated by circumstances",
+    "dynamics": ["Chemistry", "Restraint", "Temptation"],
+    "color": "#FF1493"
+  },
+  {
+    "id": "mentor_student",
+    "name": "Mentor & Student",
+    "description": "One guides the other's growth",
+    "dynamics": ["Respect", "Learning", "Wisdom"],
+    "color": "#FFB800"
+  },
+  {
+    "id": "siblings",
+    "name": "Siblings",
+    "description": "Family bonds, often complicated",
+    "dynamics": ["Protection", "Rivalry", "Connection"],
+    "color": "#9D84B7"
+  },
+  {
+    "id": "secret_alliance",
+    "name": "Secret Alliance",
+    "description": "Hidden partnership with shared goals",
+    "dynamics": ["Conspiracy", "Trust", "Secrecy"],
+    "color": "#4ECDC4"
+  },
+  {
+    "id": "reluctant_partners",
+    "name": "Reluctant Partners",
+    "description": "Forced to work together despite differences",
+    "dynamics": ["Friction", "Compromise", "Growth"],
+    "color": "#95E1D3"
+  },
+  {
+    "id": "unrequited_love",
+    "name": "Unrequited Love",
+    "description": "One-sided romantic feelings",
+    "dynamics": ["Yearning", "Hope", "Sadness"],
+    "color": "#F38181"
+  },
+  {
+    "id": "betrayal",
+    "name": "Betrayal",
+    "description": "Trust broken by deception",
+    "dynamics": ["Hurt", "Anger", "Vendetta"],
+    "color": "#AA96DA"
+  },
+  {
+    "id": "allies",
+    "name": "Allies",
+    "description": "United by common cause",
+    "dynamics": ["Cooperation", "Respect", "Shared purpose"],
+    "color": "#FCBAD3"
+  }
+]
